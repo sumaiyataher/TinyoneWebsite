@@ -1,0 +1,372 @@
+
+/* common css start */
+ :root {
+      --tiny-yellow: #fcdb00;
+      --tiny-yellow-dark: #e6c700;
+      --tiny-black: #010101;
+      --tiny-gray-text: #555555;
+      --tiny-muted: #898989;
+      --tiny-white: #ffffff;
+      --transition-smooth: all 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+body{
+    font-family:'PT Sans', sans-serif;
+    font-size: 16px ;
+    font-weight: 400;
+    color: #898989;
+   
+}
+ .c_padding{
+    padding-top: 110px;
+    padding-bottom: 110px;
+}  
+/* common css end */
+
+/* header css start  */
+
+header {
+     background-color: #fcdb00;
+      padding: 20px;
+      transition: var(--transition-smooth);
+      z-index: 1030;
+    }
+
+
+       header.scrolled {
+      padding: 12px 0;
+      background-color: rgba(252, 219, 0, 0.96);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 6px 24px rgba(1, 1, 1, 0.1);
+    }
+
+    /* .navbar-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--tiny-black);
+      font-weight: 700;
+      font-size: 30px;
+      letter-spacing: -0.5px;
+      transition: transform 0.2s ease;
+    } */
+
+    /* .navbar-logo:hover {
+      color: var(--tiny-black);
+      transform: scale(1.02);
+    } */
+/* 
+    .navbar-icon {
+      font-size: 34px;
+      color: #010101;
+    } */
+
+    .menu .nav-link {
+      font-size: 20px;
+      font-weight: 700;
+      color: #010101;
+      padding: 8px 22px !important;
+      border-radius: 999px;
+      position: relative;
+      transition: var(--transition-smooth);
+    }
+
+    .menu .nav-link:hover,
+    .menu .nav-link.active {
+      background-color: rgba(1, 1, 1, 0.08);
+    }
+
+    .navbar-toggler {
+      border: 2px solid #010101;
+      color: #010101;
+      border-radius: 10px;
+      padding: 6px 10px;
+    }
+
+    .navbar-toggler:focus {
+      box-shadow: none;
+    }
+
+.navbar-toggler-icon{
+  color: #010101;
+}
+
+  /* header css end */
+
+
+
+
+
+
+
+/* slider css start */
+
+ .slider{
+    background-color: #fcdb00;
+    padding: 50px 0 90px;
+  
+} 
+ .c_ind{
+    bottom: -75px;
+}
+
+.c_ind [data-bs-target]{
+    width:15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 1;
+    transition: var(--transition-smooth);
+} 
+
+
+
+ 
+.s_text{
+   margin-top: 50px;
+} 
+
+.s_text h1{
+font-size: 32px;
+font-weight: 700;
+color: #010101;
+}
+.s_text h2{
+    margin: 10px 0; 
+    font-size: 22px;
+  
+    }
+
+.s_text p{
+    margin-bottom: 20px;
+
+}
+
+.s_icon ul li{
+    margin-right: 30px !important;
+    
+}
+.s_icon ul li i{
+   font-size: 42px;
+    color: #010101;
+    transition: 0.5s;
+}
+.s_icon ul li i:hover {
+    color: white;
+    transform: rotate(45deg);
+
+}
+ .s_icon ul {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .platform-btn {
+      background: transparent;
+      border: none;
+      padding: 8px;
+      border-radius: 12px;
+      font-size: 40px;
+      color: #010101;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-smooth);
+    }
+
+    .platform-btn:hover {
+      transform: translateY(-4px) scale(1.1);
+      background-color: rgba(1, 1, 1, 0.07);
+    }
+
+    .platform-btn:active {
+      transform: scale(0.96);
+    } 
+
+
+
+
+/* Custom Notification Toast (Replaces alert) */
+    .tiny-toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: #010101;
+      color: #fff;
+      border-left: 4px solid  #fcdb00;
+      padding: 14px 20px;
+      border-radius: 12px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      z-index: 1080;
+      opacity: 0;
+      transform: translateY(20px);
+      pointer-events: none;
+      transition: var(--transition-smooth);
+    }
+
+    .tiny-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+
+
+/* slider css end*/
+/* feature css start*/
+.feature{
+
+}
+.c_title{ }
+
+  .c_h1{
+    margin-bottom: 15px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #010101;
+  }
+
+.c_p{
+ font-size: 20px;
+ color: #313841;
+
+  }
+
+  .f_item{
+    margin-top: 70px;
+  }
+  
+  .f_icon{
+  
+  }
+
+  .f_icon i{
+    margin-top: 2px;
+   font-size: 50px;
+  color: #010101;
+  transition: 0.3s;
+  }
+
+  .f_icon i:hover{
+   transform: scale(.8);
+   }
+ 
+  .f_text{
+  
+  }
+  .f_text h2{
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: 400;
+    color: #010101;
+  }
+
+  .f_text p{
+  letter-spacing: 1px;
+  }
+
+/* feature css end*/
+
+/* contact css start */
+
+.contact{
+    background-color: #010101;
+}
+
+.c_h1{
+    margin-bottom: 15px;
+    font-size: 32px;
+    font-weight: 700;
+  
+  }
+
+  .yellow{
+color: #fcdb00;
+  }
+
+  .c_p{
+   font-size: 20px;
+   line-height: 24px;
+  }
+
+  .ash{
+    color: #898989;
+  }
+
+  .c_forms{
+margin-top: 35px;
+margin-bottom: 70px;
+  }
+
+  .c_input{
+   height: 55px;
+  font-family: 'PT Sans', sans-serif;
+  color: #898989;
+  padding: 15px 20px;
+  }
+  .c_submit{
+    width: 100%;
+    height: 55px;
+    background-color: #fcdb00;
+    font-family: 'PT Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #010101;
+    text-transform: uppercase;
+  }
+
+  .c_submit:hover{
+    background-color: #fff;
+  }
+.c_icon{
+
+}
+.c_icon li{
+margin-right: 35px !important;
+}
+
+.c_icon li:last-child{
+  margin-right:0 !important;
+    }
+
+ .c_icon li i {
+  font-size: 37px;
+  color: #fcdb00;
+  transition: .3s;
+        } 
+
+  .c_icon li i:hover{
+   color: #fff;
+       }   
+      
+   /* footer css start   */
+        
+footer{
+    background-color: #010101;
+    padding-bottom: 120px;
+}
+
+.f_1 {}
+
+.f_1 address{
+  color: #fff;
+}
+
+.f_2{}
+
+.f_2 p a{
+  color: #fff;
+  text-decoration: none;
+}
+
+/* footer css end */

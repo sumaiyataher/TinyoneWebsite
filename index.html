@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tinyone</title>
+    <!-- font links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <!-- css links -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />
+  </head>
+  <body>
+    <!-- header start -->
+   
+<header class="fixed-top" id="mainHeader">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg p-0">
+        <!-- Brand Logo -->
+        
+  <a class="navbar-brand" href="index.html">
+            <img src="images/logo.png"  class="img-fluid logo"  alt="Tinyone">
+          </a>
+       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav_custom" aria-controls="nav_custom" aria-expanded="false" aria-label="Toggle navigation">
+           <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse menu" id="nav_custom">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#feature">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#support">Support</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#blog">Blog</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+
+  <!-- slider start -->
+  
+ <section class="slider" id="home">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-12">
+          <div id="cid" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators c_ind">
+              <button type="button" data-bs-target="#cid" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#cid" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#cid" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <!-- Carousel Slides -->
+            <div class="carousel-inner">
+              
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="row align-items-center">
+                  <div class="col-lg-5 col-md-7">
+                    <div class="s_text">
+                      <h1>Inspire your inspiration</h1>
+                      <h2>Simple to use for your app, products showcase and your inspiration</h2>
+                      <p>Discover a simple and creative way to showcase your ideas. Tinyone combines modern design, powerful features, and a smooth user experience to make your digital journey easier and more inspiring.</p>
+                      <div class="s_icon">
+                        <ul>
+                          <li class="list-inline mb-0">
+                            <button type="button" class="platform-btn" onclick="showToast('iOS App Store preview selected')" title="Available on iOS">
+                              <i class="fa fa-apple"></i>
+                            </button>
+                          </li>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('Android Google Play preview selected')" title="Available on Android">
+                              <i class="fa fa-android"></i>
+                            </button>
+                          </li>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('Windows Store preview selected')" title="Available on Windows">
+                              <i class="fa fa-windows"></i>
+                            </button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="offset-lg-2 col-lg-5 col-md-5">
+                      <div class="s_image">
+         <img src="images/banner1.png"  class="img-fluid" alt="Tinyone">
+                    
+                  
+                  </div>
+                </div>
+              </div>
+              </div>
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <div class="row align-items-center">
+                  <div class="col-lg-5 col-md-7">
+                    <div class="s_text">
+                      <h1>Crafted for modern creators</h1>
+                      <h2>Showcase your mobile experience with pixel-perfect precision</h2>
+                      <p>Design faster and launch with confidence. Every block in Tinyone is carefully balanced for legibility, contrast, and effortless cross-device adaptation across phones, tablets, and desktops.</p>
+                      <div class="s_icon">
+                        <ul>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('iOS App Store preview selected')" title="Available on iOS">
+                              <i class="fa fa-apple"></i>
+                            </button>
+                          </li>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('Android Google Play preview selected')" title="Available on Android">
+                              <i class="fa fa-android"></i>
+                            </button>
+                          </li>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('Windows Store preview selected')" title="Available on Windows">
+                              <i class="fa fa-windows"></i>
+                            </button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="offset-lg-2 col-lg-5 col-md-5">
+                       <div class="s_image text-center">
+         <img src="images/banner2.png"  class="img-fluid" alt="Tinyone">
+
+                    
+                  </div>
+                </div>
+              </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-item">
+                <div class="row align-items-center">
+                  <div class="col-lg-5 col-md-7">
+                    <div class="s_text">
+                      <h1>Ready out of the box</h1>
+                      <h2>Lightweight code, crisp icons, and smooth micro-interactions</h2>
+                      <p>Built on semantic HTML5 and modern CSS3 standards so your product landing page loads swiftly and looks memorable from the very first scroll.</p>
+                      <div class="s_icon">
+                        <ul>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('iOS App Store preview selected')" title="Available on iOS">
+                              <i class="fa fa-apple"></i>
+                            </button>
+                          </li>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('Android Google Play preview selected')" title="Available on Android">
+                              <i class="fa fa-android"></i>
+                            </button>
+                          </li>
+                          <li>
+                            <button type="button" class="platform-btn" onclick="showToast('Windows Store preview selected')" title="Available on Windows">
+                              <i class="fa fa-windows"></i>
+                            </button>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="offset-lg-2 col-lg-5 col-md-5">
+                        <div class="s_image text-center">
+         <img src="images/banner3.png"  class="img-fluid" alt="Tinyone">
+
+                  
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section> 
+
+   <!-- slider end -->
+
+
+
+
+
+  
+
+  <!-- feature start -->
+  <section class="feature c_padding" id="feature">
+    <div class="container">
+      <!-- 1st row -->
+      <div class="row justify-content-center">
+        <div class="col-xxl-8 col-lg-9 text-center">
+          <div class="c_title m-0">
+            <h1 class="c_h1">Tinyone features</h1>
+            <p class="c_p mb-0">Discover the amazing features that make Tinyone simple, powerful, and easy to use. Designed to help you work smarter and achieve more every day.</p>
+          </div>
+      </div>
+      </div>
+      <!-- 2nd row -->
+      <div class="row">
+        <!-- single item start -->
+        <div class="col-lg-4 col-md-6 col-sm-6 f_item">
+        <div class="row">
+          <div class="col-lg-3 col-md-3">
+            <div class="f_icon text-center">
+              <i class="fa fa-mobile" aria-hidden="true"></i>
+
+            </div>
+          </div>
+          <div class="col-lg-9 col-md-9">
+            <div class="f_text">
+              <h2>Fully Responsive</h2>
+              <p class="mb-0">Enjoy a seamless browsing experience across all devices. 
+                Tinyone adapts perfectly to desktops, tablets, and smartphones.</p>
+
+            </div>
+          </div>
+        </div>
+
+        </div>
+<!-- single item end -->
+<div class="col-lg-4 col-md-6 col-sm-6 f_item">
+  <div class="row">
+    <div class="col-lg-3 col-md-3">
+      <div class="f_icon text-center">
+        <i class="fa fa-lemon-o" aria-hidden="true"></i>
+      </div>
+    </div>
+    <div class="col-lg-9 col-md-9">
+      <div class="f_text">
+        <h2>Fully Layered PSD</h2>
+        <p class="mb-0">A well-organized and thoughtfully structured design that makes customization simple, flexible, and convenient</p>
+     </div>
+    </div>
+  </div>
+
+  </div>
+ <!-- single item end -->
+<!-- single item start -->
+<div class="col-lg-4 col-md-6 col-sm-6 f_item">
+  <div class="row">
+    <div class="col-lg-3 col-md-3">
+      <div class="f_icon text-center">
+        <i class="fa fa-folder-o" aria-hidden="true"></i>
+</div>
+    </div>
+    <div class="col-lg-9 col-md-9">
+      <div class="f_text">
+        <h2>Font Awesome Icons</h2>
+        <p class="mb-0">Enhance your design with beautiful, modern icons. Add visual appeal and communicate ideas clearly through stylish icon elements.</p>
+      </div>
+    </div>
+  </div>
+</div>
+ <!-- single item end -->
+ <!-- single item start -->
+ <div class="col-lg-4 col-md-6 col-sm-6 f_item">
+  <div class="row">
+    <div class="col-lg-3 col-md-3">
+      <div class="f_icon text-center">
+        <i class="fa fa-code" aria-hidden="true"></i>
+
+      </div>
+    </div>
+    <div class="col-lg-9 col-md-9">
+      <div class="f_text">
+        <h2>HTML3 & CSS3 </h2>
+        <p class="mb-0">Built with modern HTML5 and CSS3 to create a clean, 
+          structured, and visually appealing website with smooth styling.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- single item end -->
+<!-- single item start -->
+<div class="col-lg-4 col-md-6 col-sm-6 f_item">
+  <div class="row">
+    <div class="col-lg-3 col-md-3">
+      <div class="f_icon text-center">
+        <i class="fa fa-envelope-o" aria-hidden="true"></i>
+
+      </div>
+    </div>
+    <div class="col-lg-9 col-md-9">
+      <div class="f_text">
+        <h2>Email Template</h2>
+        <p class="mb-0">Create professional and engaging email experiences with 
+          a clean layout and user-friendly design. </p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- single item end -->
+<!-- single item start -->
+<div class="col-lg-4 col-md-6 col-sm-6 f_item">
+  <div class="row">
+    <div class="col-lg-3 col-md-3">
+      <div class="f_icon text-center">
+        <i class="fa fa-bookmark-o" aria-hidden="true"></i>
+      </div>
+    </div>
+    <div class="col-lg-9 col-md-9">
+      <div class="f_text">
+        <h2>Free to download</h2>
+        <p class="mb-0">Explore, customize, and enjoy Tinyone. A simple and accessible design concept created to inspire creativity.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- single item end -->
+</div>
+  </div>
+</section>
+ <!-- feature end -->
+
+  <!-- contact start -->
+  <section class="contact c_padding" id="support">
+    <div class="container">
+      <!-- 1st row -->
+      <div class="row justify-content-center">
+        <div class="col-xxl-8 col-lg-9 text-center">
+          <div class="c_title text-center">
+            <h1 class="c_h1 yellow">keep in touch with us</h1>
+            <p class="c_p mb-0 ash">We would love to hear from you! Stay connected with us for updates, feedback, and exciting new ideas. Follow us on social media and be part of our creative journey.Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+      </div>
+      </div>
+      <!-- 2nd row -->
+   
+
+     <div class="row justify-content-center">
+        <div class="col-xxl-8 col-lg-9 col-md-10">
+          <div class="c_forms">
+              <form id="subscribeForm" novalidate>
+              <div class="row g-3">
+                <div class="col-lg-9 col-md-9">
+                  <input type="email" 
+                  id="emailInput"
+                  class="form-control c_input" 
+                  placeholder="Enter your email to update">
+                </div>
+                <div class="col-lg-3 col-md-3">
+                 <button type="submit" class="btn c_submit">Submit</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>  
+      <!-- 3rd row -->
+      <div class="row justify-content-center">
+        <div class="col-lg-5">
+          <div class="c_icon text-center">
+            <ul class="list-inline mb-0">
+              <li class="list-inline-item mb-0">
+                <a href="#support" onclick="showToast('Opening Tinyone Facebook page')" ><i class="fa fa-facebook-square" aria-hidden="true"></i></a></li>
+    <li class="list-inline-item"><a href= "#support" onclick="showToast('Opening Tinyone Facebook page')"><i class="fa fa-twitter-square" aria-hidden="true"></i>
+    </i></a></li>
+  <li class="list-inline-item"><a href="#support" onclick="showToast('Opening Tinyone Facebook page')"><i class="fa fa-google-plus-square" aria-hidden="true"></i>
+              </a></li>
+              <li class="list-inline-item"><a href="#support" onclick="showToast('Opening Tinyone Facebook page')"><i class="fa fa-pinterest-square" aria-hidden="true"></i></a></li>
+            </ul>
+
+          </div>
+
+        </div>
+
+
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- contact end -->
+
+  <!-- footer start -->
+<footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+          <div class="f_1">
+         <address class="mb-0">
+          HALOVIETNAM LTD<br>
+          66, Dang Van ngu, Dong Da<br>
+          Hanoi, Vietnam<br>
+          contact@halovietnam.com<br>
+          +844 35149182
+         </address>
+
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-2 col-sm-3 col-6">
+          <div class="f_2">
+            <p class="mb-0"><a href="#">Examples</a></p>
+            <p class="mb-0"><a href="#"> Shop</a></p>
+           <p class="mb-0"><a href="#">Licence</a></p>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-2 col-sm-3 col-6">
+          <div class="f_2">
+            <p class="mb-0"><a href="#"> Contact</a></p>
+            <p class="mb-0"><a href="#"> About</a></p>
+            <p class="mb-0"><a href="#">Privacy </a></p>
+            <p class="mb-0"><a href="#">Terms</a></p>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-2 col-sm-3 col-6">
+          <div class="f_2">
+            <p class="mb-0"><a href="#">Download</a></p>
+            <p class="mb-0"><a href="#">Support</a></p>
+            <p class="mb-0"><a href="#">Documents</a></p>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-2 col-sm-3 col-6">
+          <div class="f_2">
+            <p class="mb-0"><a href="#">Media</a></p>
+            <p class="mb-0"><a href="#">Blog</a></p>
+            <p class="mb-0"><a href="#">Forms</a></p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+</footer>
+
+  <!-- footer end -->
+   <div id="tinyToast" class="tiny-toast" role="status" aria-live="polite">
+    <i class="fa fa-circle-check text-warning fs-5"></i>
+    <span id="toastMessage">Action completed!</span>
+  </div>
+
+
+       <!-- js links -->
+        <script src="js/jquery-3.7.1.min.js"></script> 
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
